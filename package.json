@@ -1,6 +1,6 @@
 {
   "name": "fleet-bridge",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "stdio MCP server bridging OpenClaw + Hermes fleet agents to any MCP client",
   "type": "module",
   "main": "dist/index.js",
@@ -10,7 +10,8 @@
   "scripts": {
     "build": "tsc",
     "start": "node dist/index.js",
-    "dev": "tsx index.ts"
+    "dev": "tsx index.ts",
+    "prepublishOnly": "npm run build"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2"
@@ -19,5 +20,17 @@
     "@types/node": "^26.6.6",
     "tsx": "^4.23.15",
     "typescript": "^7.0.2"
+  },
+  "files": [
+    "dist",
+    "bin",
+    "README.md",
+    "LICENSE",
+    "agents.example.json",
+    "hermes-agents.example.json"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/leverframe/fleet-bridge.git"
   }
 }
